@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.0
+
+- `vectors/receipt-rejected.json`: a rejected receipt with a failed file and different terms.
+
 ## v0.2.0
 
 - `vectors/batch-refuse.json`: five damaged batch files that a reader must refuse.

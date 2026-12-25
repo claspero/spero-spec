@@ -151,7 +151,7 @@ Exclusive to the buyer: <yes or no>
 Buyer can resell: <yes or no>
 ```
 
-The file list hash is the `hex` hash of one `<hash> <json(name)>` line for each file, with a line feed between them. Positions start at 1, with a comma and a space between them. An empty list is `none`. The text has no line feed at the end.
+The file list hash is the `hex` hash of one `<hash> <json(name)>` line for each file, with a line feed between them. Positions start at 1, with a comma and a space between them. An empty list is `none`. `vectors/receipt-rejected.json` has a receipt with a failed file. The text has no line feed at the end.
 
 To accept a receipt, check both signatures, the first lock, the operator wallet and the sample. The date is a claim of the two sides.
 

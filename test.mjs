@@ -40,8 +40,8 @@ test("random sample", async () => {
     assert.deepEqual(all.slice(0, k).sort((a, b) => a - b), d.positions);
   }
 });
-test("receipt text and signatures", async () => {
-  const { receipt: r, text } = await load("receipt"), yes = (b) => b ? "yes" : "no", list = (a) => a.map((i) => i + 1).join(", ") || "none";
+for (const name of ["receipt", "receipt-rejected"]) test(`${name}: text and signatures`, async () => {
+  const { receipt: r, text } = await load(name), yes = (b) => b ? "yes" : "no", list = (a) => a.map((i) => i + 1).join(", ") || "none";
   assert.equal(["Claspero receipt v1", "This signature does not move money.", "", `Network: Solana ${r.cluster}`, `Order copy: ${r.copy}`, `Batch: ${r.batch}`, `Batch hash: ${r.root}`, `Lock transaction: ${r.lock}`, `Date: ${r.date}`, `Decision: ${r.decision}`, `Files: ${r.files.length}`, `File list hash: ${hex(r.files.map((f) => `${f.hash} ${JSON.stringify(f.name)}`).join("\n"))}`, `Sample: ${list(r.sample)}`, `Failed: ${list(r.failed)}`, `Consent of people recorded: ${yes(r.terms.consent)}`, `Exclusive to the buyer: ${yes(r.terms.exclusive)}`, `Buyer can resell: ${yes(r.terms.resale)}`].join("\n"), text);
   for (const s of [r.buyer, r.operator]) {
     const k = createPublicKey({ key: { kty: "OKP", crv: "Ed25519", x: unbase58(s.address).toString("base64url") }, format: "jwk" });
