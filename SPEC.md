@@ -119,7 +119,7 @@ The buyer sends USDC to the operator wallet with a `TransferChecked` instruction
 claspero:pay:1:<root>
 ```
 
-Count a payment only if the transaction has no error, has exactly one memo, has this memo, and increases the USDC balance of the operator wallet.
+Count a payment only if the transaction has no error, has exactly one memo, has this memo, and increases the USDC balance of the operator wallet. The amount is that increase, in units of 0.000001 USDC. `vectors/payment.json` has transactions that count and transactions that do not.
 
 ## Receipt
 

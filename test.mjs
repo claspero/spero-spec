@@ -50,3 +50,10 @@ for (const name of ["receipt", "receipt-rejected"]) test(`${name}: text and sign
   }
 });
 test("damaged batch files are refused", async () => { for (const v of await load("batch-refuse")) assert.throws(() => split(un(v.file)), undefined, v.why); });
+test("only a correct payment counts", async () => {
+  const { operator, usdc, root, cases } = await load("payment"), MEMO = "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr";
+  for (const { why, transaction: { transaction: t, meta }, amount } of cases) {
+    const memos = t.message.instructions.filter((i) => i.programId === MEMO), sum = (l) => l.filter((b) => b.mint === usdc && b.owner === operator).reduce((n, b) => n + BigInt(b.uiTokenAmount.amount), 0n), up = sum(meta.postTokenBalances) - sum(meta.preTokenBalances);
+    assert.equal(String(!meta.err && memos.length === 1 && memos[0].parsed === `claspero:pay:1:${root}` && up > 0n ? up : 0n), amount, why);
+  }
+});

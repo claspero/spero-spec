@@ -1,0 +1,422 @@
+{
+  "operator": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+  "usdc": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+  "root": "774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb",
+  "cases": [
+    {
+      "why": "A correct payment",
+      "transaction": {
+        "transaction": {
+          "message": {
+            "accountKeys": [
+              {
+                "pubkey": "8vqHzcrggaHfqy1WHMPRsxugx16tJSQNpHJBk39QZTCN"
+              }
+            ],
+            "instructions": [
+              {
+                "programId": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+                "parsed": "claspero:pay:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+              }
+            ]
+          }
+        },
+        "meta": {
+          "err": null,
+          "preTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "1000000"
+              }
+            }
+          ],
+          "postTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "13000000"
+              }
+            }
+          ]
+        }
+      },
+      "amount": "12000000"
+    },
+    {
+      "why": "The first payment to this wallet",
+      "transaction": {
+        "transaction": {
+          "message": {
+            "accountKeys": [
+              {
+                "pubkey": "8vqHzcrggaHfqy1WHMPRsxugx16tJSQNpHJBk39QZTCN"
+              }
+            ],
+            "instructions": [
+              {
+                "programId": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+                "parsed": "claspero:pay:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+              }
+            ]
+          }
+        },
+        "meta": {
+          "err": null,
+          "preTokenBalances": [],
+          "postTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "13000000"
+              }
+            }
+          ]
+        }
+      },
+      "amount": "13000000"
+    },
+    {
+      "why": "The transaction failed",
+      "transaction": {
+        "transaction": {
+          "message": {
+            "accountKeys": [
+              {
+                "pubkey": "8vqHzcrggaHfqy1WHMPRsxugx16tJSQNpHJBk39QZTCN"
+              }
+            ],
+            "instructions": [
+              {
+                "programId": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+                "parsed": "claspero:pay:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+              }
+            ]
+          }
+        },
+        "meta": {
+          "err": {
+            "InstructionError": [
+              1,
+              "Custom"
+            ]
+          },
+          "preTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "1000000"
+              }
+            }
+          ],
+          "postTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "13000000"
+              }
+            }
+          ]
+        }
+      },
+      "amount": "0"
+    },
+    {
+      "why": "There is no memo",
+      "transaction": {
+        "transaction": {
+          "message": {
+            "accountKeys": [
+              {
+                "pubkey": "8vqHzcrggaHfqy1WHMPRsxugx16tJSQNpHJBk39QZTCN"
+              }
+            ],
+            "instructions": []
+          }
+        },
+        "meta": {
+          "err": null,
+          "preTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "1000000"
+              }
+            }
+          ],
+          "postTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "13000000"
+              }
+            }
+          ]
+        }
+      },
+      "amount": "0"
+    },
+    {
+      "why": "There are two memos",
+      "transaction": {
+        "transaction": {
+          "message": {
+            "accountKeys": [
+              {
+                "pubkey": "8vqHzcrggaHfqy1WHMPRsxugx16tJSQNpHJBk39QZTCN"
+              }
+            ],
+            "instructions": [
+              {
+                "programId": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+                "parsed": "claspero:pay:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+              },
+              {
+                "programId": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+                "parsed": "claspero:pay:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+              }
+            ]
+          }
+        },
+        "meta": {
+          "err": null,
+          "preTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "1000000"
+              }
+            }
+          ],
+          "postTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "13000000"
+              }
+            }
+          ]
+        }
+      },
+      "amount": "0"
+    },
+    {
+      "why": "The memo is for a different batch",
+      "transaction": {
+        "transaction": {
+          "message": {
+            "accountKeys": [
+              {
+                "pubkey": "8vqHzcrggaHfqy1WHMPRsxugx16tJSQNpHJBk39QZTCN"
+              }
+            ],
+            "instructions": [
+              {
+                "programId": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+                "parsed": "claspero:pay:1:0000000000000000000000000000000000000000000000000000000000000000"
+              }
+            ]
+          }
+        },
+        "meta": {
+          "err": null,
+          "preTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "1000000"
+              }
+            }
+          ],
+          "postTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "13000000"
+              }
+            }
+          ]
+        }
+      },
+      "amount": "0"
+    },
+    {
+      "why": "The memo is a lock",
+      "transaction": {
+        "transaction": {
+          "message": {
+            "accountKeys": [
+              {
+                "pubkey": "8vqHzcrggaHfqy1WHMPRsxugx16tJSQNpHJBk39QZTCN"
+              }
+            ],
+            "instructions": [
+              {
+                "programId": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+                "parsed": "claspero:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+              }
+            ]
+          }
+        },
+        "meta": {
+          "err": null,
+          "preTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "1000000"
+              }
+            }
+          ],
+          "postTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "13000000"
+              }
+            }
+          ]
+        }
+      },
+      "amount": "0"
+    },
+    {
+      "why": "The money went to a different wallet",
+      "transaction": {
+        "transaction": {
+          "message": {
+            "accountKeys": [
+              {
+                "pubkey": "8vqHzcrggaHfqy1WHMPRsxugx16tJSQNpHJBk39QZTCN"
+              }
+            ],
+            "instructions": [
+              {
+                "programId": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+                "parsed": "claspero:pay:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+              }
+            ]
+          }
+        },
+        "meta": {
+          "err": null,
+          "preTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "1000000"
+              }
+            }
+          ],
+          "postTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "1000000"
+              }
+            },
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "DVKmx6iAy23jF8aeCUR1s4qXqoKhPt72Zh64kA9DgzkE",
+              "uiTokenAmount": {
+                "amount": "12000000"
+              }
+            }
+          ]
+        }
+      },
+      "amount": "0"
+    },
+    {
+      "why": "The token is not USDC",
+      "transaction": {
+        "transaction": {
+          "message": {
+            "accountKeys": [
+              {
+                "pubkey": "8vqHzcrggaHfqy1WHMPRsxugx16tJSQNpHJBk39QZTCN"
+              }
+            ],
+            "instructions": [
+              {
+                "programId": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+                "parsed": "claspero:pay:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+              }
+            ]
+          }
+        },
+        "meta": {
+          "err": null,
+          "preTokenBalances": [],
+          "postTokenBalances": [
+            {
+              "mint": "DVKmx6iAy23jF8aeCUR1s4qXqoKhPt72Zh64kA9DgzkE",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "12000000"
+              }
+            }
+          ]
+        }
+      },
+      "amount": "0"
+    },
+    {
+      "why": "The balance went down",
+      "transaction": {
+        "transaction": {
+          "message": {
+            "accountKeys": [
+              {
+                "pubkey": "8vqHzcrggaHfqy1WHMPRsxugx16tJSQNpHJBk39QZTCN"
+              }
+            ],
+            "instructions": [
+              {
+                "programId": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+                "parsed": "claspero:pay:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+              }
+            ]
+          }
+        },
+        "meta": {
+          "err": null,
+          "preTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "1000000"
+              }
+            }
+          ],
+          "postTokenBalances": [
+            {
+              "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+              "owner": "Epb9RbBZLCoYqgcWVdLGZKKTbHVemxP84Dd8gyYToBS2",
+              "uiTokenAmount": {
+                "amount": "1"
+              }
+            }
+          ]
+        }
+      },
+      "amount": "0"
+    }
+  ]
+}

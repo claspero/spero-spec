@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.6.0
+
+- The amount of a payment, and `vectors/payment.json` with ten transactions that count or do not count.
+
 ## v0.5.0
 
 - `vectors/draw-edges.json`: samples of 1 file and of 500 files.
