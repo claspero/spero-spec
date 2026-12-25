@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.5.0
+
+- `vectors/draw-edges.json`: samples of 1 file and of 500 files.
+
 ## v0.4.0
 
 - `vectors/sealed-refuse.json`: four changed sealed files that a reader must refuse.

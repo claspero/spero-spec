@@ -109,7 +109,7 @@ Take the first block at or after the lock slot plus 32. `blockhash` is the hash 
 3. Read the first 6 bytes as a big endian number `v`. Set `j = i + (v mod (files - i))`. Exchange the values at `i` and `j`.
 4. The sample is the first values of the list, in increasing order.
 
-If the sample size is above the number of files, the sample is all files.
+If the sample size is above the number of files, the sample is all files. `vectors/draw-edges.json` has the smallest and the largest batches.
 
 ## Payment
 

@@ -35,7 +35,7 @@ test("batch file, keys, batch hash and references", async () => {
   assert.equal(base58(sha(`claspero ref v1 ${m.cluster} ${m.copy} ${m.batch}`)), v.ref); assert.equal(base58(sha(`claspero pay ref v1 ${v.ref}`)), v.payRef);
 });
 test("random sample", async () => {
-  for (const d of await load("draw")) {
+  for (const d of [...await load("draw"), ...await load("draw-edges")]) {
     const all = Array.from({ length: d.files }, (_, i) => i), k = Math.min(d.sample, d.files);
     for (let i = 0; i < k; i++) { const j = i + sha(`claspero draw v1 ${d.blockhash} ${d.root} ${i}`).readUIntBE(0, 6) % (d.files - i); [all[i], all[j]] = [all[j], all[i]]; }
     assert.deepEqual(all.slice(0, k).sort((a, b) => a - b), d.positions);
