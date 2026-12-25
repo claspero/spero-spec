@@ -1,0 +1,14 @@
+{
+  "name": "spero-spec",
+  "version": "0.1.0",
+  "description": "File formats and test data for Claspero.",
+  "license": "Apache-2.0",
+  "author": "Claspero",
+  "type": "module",
+  "files": ["SPEC.md", "vectors", "test.mjs"],
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test test.mjs" },
+  "repository": { "type": "git", "url": "git+https://github.com/claspero/spero-spec.git" },
+  "homepage": "https://docs.claspero.com",
+  "keywords": ["claspero", "solana", "robotics", "specification", "test-vectors"]
+}

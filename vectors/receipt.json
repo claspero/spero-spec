@@ -1,0 +1,46 @@
+{
+  "receipt": {
+    "claspero": "receipt",
+    "v": 1,
+    "copy": "r_O6ZAwUxmH-C1gRSL_91g",
+    "batch": 1,
+    "cluster": "devnet",
+    "root": "774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb",
+    "lock": "2uHZsD2MnN26wpQ6BujSfRGQU4ha2rs3WJaLhGJSSYT5A5Y5saY4erQW892DDqyrsGmXaGkdt1pRwAxHHqMgJNrc",
+    "date": "2026-12-25",
+    "decision": "accepted",
+    "sample": [
+      0,
+      2
+    ],
+    "failed": [],
+    "terms": {
+      "consent": true,
+      "exclusive": true,
+      "resale": false
+    },
+    "files": [
+      {
+        "name": "one.csv",
+        "hash": "7692c3ad3540bb803c020b3aee66cd8887123234ea0c6e7143c0add73ff431ed"
+      },
+      {
+        "name": "two \"b\".csv",
+        "hash": "3fc4ccfe745870e2c0d99f71f30ff0656c8dedd41cc1d7d3d376b0dbe685e2f3"
+      },
+      {
+        "name": "trés.csv",
+        "hash": "4e3499cde7993e76b041dd27ba4bf7c3a397f9f998db00ea1e5506c9806434b0"
+      }
+    ],
+    "buyer": {
+      "address": "AV4Ju9erKbAqU8ZwSZtCUS38TzkzWAoEQQMNSphxMFup",
+      "sig": "YD7a-4ed0uquB2Pbshc-8qfSFV6KQ7jwvLDiQ9NH4EJSEjTcv_ROMGwEb1U0rQ_vkrGtDThGr1y1SCs6xcOjAg"
+    },
+    "operator": {
+      "address": "8fMvyMbDRQsddYoZFEamzkWQpQs7XcP4R5tu68EpfxHf",
+      "sig": "5RkMPtWr7dNXPCBKcfzlz_QSnfK-RtEXVSUhCGIyYjLEsibwX0LXyPROSURb1nVjbFIt3fCSBTEbPi62G58TDQ"
+    }
+  },
+  "text": "Claspero receipt v1\nThis signature does not move money.\n\nNetwork: Solana devnet\nOrder copy: r_O6ZAwUxmH-C1gRSL_91g\nBatch: 1\nBatch hash: 774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb\nLock transaction: 2uHZsD2MnN26wpQ6BujSfRGQU4ha2rs3WJaLhGJSSYT5A5Y5saY4erQW892DDqyrsGmXaGkdt1pRwAxHHqMgJNrc\nDate: 2026-12-25\nDecision: accepted\nFiles: 3\nFile list hash: d503f2590234ba913fce401f43f6c2caee9478fd83a6348f683eab8207812071\nSample: 1, 3\nFailed: none\nConsent of people recorded: yes\nExclusive to the buyer: yes\nBuyer can resell: no"
+}

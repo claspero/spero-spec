@@ -1,0 +1,44 @@
+{
+  "note": "Test keys. Do not use them.",
+  "operator": {
+    "pub": "clasp1od7yaQuSI4X2iu66s5GGreaLfOw68PKsrZ2TZbqXR0Q",
+    "priv": "SFlUuL8iVlKNNl3jET7EWjsVvg5-5DRFxCc1SwXZNmU"
+  },
+  "sealed": {
+    "claspero": "sealed",
+    "v": 1,
+    "to": "clasp1od7yaQuSI4X2iu66s5GGreaLfOw68PKsrZ2TZbqXR0Q",
+    "from": "clasp1f1WnzHM2_8tLpR6Mz8_-W50_gBh1a8_ubd2tTEwX-3E",
+    "data": "vg4SjLytnRATAJxfNZFBfCUlfN5i2PMpKMYDAk4NlVmFcdEVMsPXk-8_N0S5zF7ZpgV4XldvS6i0TkrehF7PknKC1lopPL44jTlGPveyVvQjPNm4o74N_-TZrmizK8ZWW7FdSQt-9N_uw0-Px6RkhFKiHtTEIzsK7Dhuf6yvaczxlY8W33yfwMUXDZGjBn5UdLgak2nRqpcSI_1wNutWkFTQd8bFopYrd0yPrKRRCkKtbcbDzAlcPaic1dOnmYsV-paZZ8F3CyoI3ukqfMiDOPGHq2ZP7M0yZjrmM4SY5srQWxZowLDbvcUgHUsagV66Gvc6JXiOUg9R7xj2e0dh11n0VEx5nlGxzEu4gaHC87dz0gUE5gNQUxOeHI4TMKC2g_F0bHjkHrrZ3aCwXZoTT4C_93ucRMkNghgY0BzJ-NLxZg0W0SFSOuPR5aFtBUirpLnrG5h-75CONc_JqJumH-_IgSOqLrd_NKHrbDDYlYtoyIV-iH8tMwxbaJquc_6YlJf3U2lHq9Mfkl68kw_3lJLzCCW_s6sUgmoBEFF3ekXfbhYum_hPGMuw4mGXOQ"
+  },
+  "opens": {
+    "claspero": "brief",
+    "v": 1,
+    "copy": "r_O6ZAwUxmH-C1gRSL_91g",
+    "cluster": "devnet",
+    "buyer": "clasp1n18oKfpoZfgTI4yxNfz7T_NfrmqoxIynWYNt38VYjyo",
+    "part": "Sleeves",
+    "task": "Fold a shirt",
+    "taskRules": [
+      "The shirt is folded."
+    ],
+    "rules": {
+      "min": 10,
+      "max": 60,
+      "gap": 200,
+      "joints": true,
+      "frames": true,
+      "copies": true
+    },
+    "batchSize": 3,
+    "sampleSize": 2,
+    "price": "4",
+    "days": 7,
+    "reviewer": "",
+    "terms": {
+      "consent": true,
+      "exclusive": true,
+      "resale": false
+    }
+  }
+}

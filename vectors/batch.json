@@ -1,0 +1,53 @@
+{
+  "file": "Q0xTUDEKYAMAAHsiY2xhc3Blcm8iOiJiYXRjaCIsInYiOjEsImNvcHkiOiJyX082WkF3VXhtSC1DMWdSU0xfOTFnIiwiYmF0Y2giOjEsImNsdXN0ZXIiOiJkZXZuZXQiLCJmaWxlcyI6W3sibmFtZSI6Im9uZS5jc3YiLCJzaXplIjoxOSwicGxhaW4iOiI3NjkyYzNhZDM1NDBiYjgwM2MwMjBiM2FlZTY2Y2Q4ODg3MTIzMjM0ZWEwYzZlNzE0M2MwYWRkNzNmZjQzMWVkIiwiY2lwaGVyIjoiYzUwNzZlNDJmZmFmOGZkOTVjNjk2NzNmMmQ0ODk3MjEzMTIwZWUyZDIzMWU1M2U1NjM3NjRiNTY2NzZhNGU1NiIsImtleSI6IjFlMmQ5NjUxYWI1ZjEyMmFhZGZkOTYwOTBmY2M1ODliYWI0NzY1MjRiMmZhNTQ2NTI0NzcxNWY4NjU0ZmQxMzMifSx7Im5hbWUiOiJ0d28gXCJiXCIuY3N2Iiwic2l6ZSI6MTksInBsYWluIjoiM2ZjNGNjZmU3NDU4NzBlMmMwZDk5ZjcxZjMwZmYwNjU2YzhkZWRkNDFjYzFkN2QzZDM3NmIwZGJlNjg1ZTJmMyIsImNpcGhlciI6IjY5ZmMxMjQ2MmFlMGEwNGFiMjRiMTdkMzVmNjUxMjQ4ZjIwNzJhMjI1YmRlMzI1NDA3NWI0YjU1ZmE0MDY2MjciLCJrZXkiOiI3NWY5ZmNiMjFmY2M3OTdlMDZiYWFkMTBjNzNjMDA0YjI2MWFiYWEwMDdiOWRlZDYzYTEwMTUxOGQ3NWI2NzIwIn0seyJuYW1lIjoidHLDqXMuY3N2Iiwic2l6ZSI6MjQsInBsYWluIjoiNGUzNDk5Y2RlNzk5M2U3NmIwNDFkZDI3YmE0YmY3YzNhMzk3ZjlmOTk4ZGIwMGVhMWU1NTA2Yzk4MDY0MzRiMCIsImNpcGhlciI6Ijk3NzA5YTUxNDBjMmQzZjMzOTM5ZDM4YTMyMGFkZmNhNWU2ZWI3NTU1MjE3Y2I1MTZmYjdjM2FkNDY1ZmMyYjUiLCJrZXkiOiIwNDMwNjljNTE5MjQ5OTc5YzRkZWYyMWE3NzRlOGJkNjQwMGMyYzE3OWI2N2Q1Mjg5YjZmMjUwY2FkNDczNGEzIn1dfUSkC-F9UgO1S4Emqv5O1slM54ii70SIDRNOyoelimxIDTdxIPI2_D3lkUDk5Rz8-3XpJXBWmMXcOBnQPeOf",
+  "manifest": {
+    "claspero": "batch",
+    "v": 1,
+    "copy": "r_O6ZAwUxmH-C1gRSL_91g",
+    "batch": 1,
+    "cluster": "devnet",
+    "files": [
+      {
+        "name": "one.csv",
+        "size": 19,
+        "plain": "7692c3ad3540bb803c020b3aee66cd8887123234ea0c6e7143c0add73ff431ed",
+        "cipher": "c5076e42ffaf8fd95c69673f2d4897213120ee2d231e53e563764b56676a4e56",
+        "key": "1e2d9651ab5f122aadfd96090fcc589bab476524b2fa5465247715f8654fd133"
+      },
+      {
+        "name": "two \"b\".csv",
+        "size": 19,
+        "plain": "3fc4ccfe745870e2c0d99f71f30ff0656c8dedd41cc1d7d3d376b0dbe685e2f3",
+        "cipher": "69fc12462ae0a04ab24b17d35f651248f2072a225bde3254075b4b55fa406627",
+        "key": "75f9fcb21fcc797e06baad10c73c004b261abaa007b9ded63a101518d75b6720"
+      },
+      {
+        "name": "trés.csv",
+        "size": 24,
+        "plain": "4e3499cde7993e76b041dd27ba4bf7c3a397f9f998db00ea1e5506c9806434b0",
+        "cipher": "97709a5140c2d3f33939d38a320adfca5e6eb7555217cb516fb7c3ad465fc2b5",
+        "key": "043069c519249979c4def21a774e8bd6400c2c179b67d5289b6f250cad4734a3"
+      }
+    ]
+  },
+  "keys": {
+    "claspero": "keys",
+    "v": 1,
+    "root": "774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb",
+    "keys": {
+      "0": "WGo5GZSrFM6VYFEOTKi6gTzbCX3y5AkHPwL4-efdARM",
+      "1": "Pe9XJUfMvj5AV2XOcqAVLSXtpndbxNsQqSjxhdTAPvE",
+      "2": "nvtoSG8ESoF3ffs_JzSIW7_Btu78imeTWbsrXoQw_fc"
+    }
+  },
+  "plain": [
+    "one",
+    "two",
+    "three é"
+  ],
+  "root": "774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb",
+  "ref": "BXY6eWU6Z1bCjbMpucEnqjs6MtVWJRuLFphh2LCxtRKd",
+  "lockMemo": "claspero:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb",
+  "payRef": "Y1bfiQXSEnaJdqwhR3ezhCpiuQEui4HtwerBczuTKMJ",
+  "payMemo": "claspero:pay:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+}

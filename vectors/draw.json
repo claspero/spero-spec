@@ -1,0 +1,69 @@
+[
+  {
+    "blockhash": "5zmeEpPBAx4RC9H4PNY6TtQE9GcQDE3UmXftEoyU5To8",
+    "root": "774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb",
+    "files": 3,
+    "sample": 2,
+    "positions": [
+      0,
+      2
+    ]
+  },
+  {
+    "blockhash": "5zmeEpPBAx4RC9H4PNY6TtQE9GcQDE3UmXftEoyU5To8",
+    "root": "774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb",
+    "files": 25,
+    "sample": 10,
+    "positions": [
+      0,
+      2,
+      9,
+      10,
+      15,
+      18,
+      19,
+      20,
+      23,
+      24
+    ]
+  },
+  {
+    "blockhash": "5zmeEpPBAx4RC9H4PNY6TtQE9GcQDE3UmXftEoyU5To8",
+    "root": "774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb",
+    "files": 500,
+    "sample": 20,
+    "positions": [
+      29,
+      54,
+      76,
+      102,
+      127,
+      152,
+      218,
+      223,
+      267,
+      277,
+      279,
+      311,
+      342,
+      351,
+      378,
+      382,
+      391,
+      422,
+      426,
+      466
+    ]
+  },
+  {
+    "blockhash": "5zmeEpPBAx4RC9H4PNY6TtQE9GcQDE3UmXftEoyU5To8",
+    "root": "774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb",
+    "files": 3,
+    "sample": 10,
+    "positions": [
+      0,
+      1,
+      2
+    ]
+  }
+]
