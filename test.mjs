@@ -68,3 +68,7 @@ test("the Python reader agrees with the vectors", () => {
   const dir = new URL(".", import.meta.url), r = spawnSync("python3", ["-I", "read.py", "vectors"], { cwd: dir, encoding: "utf8" });
   assert.equal(r.status, 0, r.stdout + r.stderr); assert.ok(r.stdout.trim().split("\n").length > 10);
 });
+test("a key file must be for this batch", async () => {
+  const { root, manifest, keys } = await load("batch"), accept = (k) => k.root === root && Object.entries(k.keys).every(([i, s]) => un(s).length === 32 && hex(un(s)) === manifest.files[i]?.key);
+  assert.ok(accept(keys)); for (const v of await load("keys-refuse")) assert.ok(!accept(v.keys), v.why);
+});

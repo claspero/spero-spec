@@ -72,7 +72,7 @@ The JSON inside a sealed file that a buyer sends to one operator.
 { "claspero": "keys", "v": 1, "root": "…", "keys": { "0": "…" } }
 ```
 
-`keys` maps a file position to the `b64` of its AES key. It can have some of the keys. Compare the hash of each key with the manifest before you use it.
+`keys` maps a file position to the `b64` of its AES key. It can have some of the keys. Compare the hash of each key with the manifest before you use it. Refuse a key file when `root` is not the hash of your batch. `vectors/keys-refuse.json` has key files to refuse.
 
 ## Batch hash
 

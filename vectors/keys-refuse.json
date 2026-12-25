@@ -1,0 +1,38 @@
+[
+  {
+    "why": "The key file is for a different batch",
+    "keys": {
+      "claspero": "keys",
+      "v": 1,
+      "root": "0000000000000000000000000000000000000000000000000000000000000000",
+      "keys": {
+        "0": "WGo5GZSrFM6VYFEOTKi6gTzbCX3y5AkHPwL4-efdARM",
+        "1": "Pe9XJUfMvj5AV2XOcqAVLSXtpndbxNsQqSjxhdTAPvE",
+        "2": "nvtoSG8ESoF3ffs_JzSIW7_Btu78imeTWbsrXoQw_fc"
+      }
+    }
+  },
+  {
+    "why": "Two keys are exchanged",
+    "keys": {
+      "claspero": "keys",
+      "v": 1,
+      "root": "774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb",
+      "keys": {
+        "0": "Pe9XJUfMvj5AV2XOcqAVLSXtpndbxNsQqSjxhdTAPvE",
+        "1": "WGo5GZSrFM6VYFEOTKi6gTzbCX3y5AkHPwL4-efdARM"
+      }
+    }
+  },
+  {
+    "why": "The key is too short",
+    "keys": {
+      "claspero": "keys",
+      "v": 1,
+      "root": "774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb",
+      "keys": {
+        "0": "WGo5GZSrFM6VYFEOTKi6gTzbCX3y5AkHPwL4-ef"
+      }
+    }
+  }
+]

@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.10.0
+
+- `vectors/keys-refuse.json`: three key files that a reader must refuse.
+
 ## v0.9.0
 
 - `read.py` writes the receipt text.
