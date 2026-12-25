@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.2.0
+
+- `vectors/batch-refuse.json`: five damaged batch files that a reader must refuse.
+
 ## v0.1.0
 
 - File formats, version 1.

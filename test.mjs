@@ -10,6 +10,11 @@ const A = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz";
 const base58 = (b) => { let n = BigInt(`0x${b.toString("hex")}`), s = ""; for (; n; n /= 58n) s = A[Number(n % 58n)] + s; for (const x of b) { if (x) break; s = `1${s}`; } return s; };
 const unbase58 = (s) => { let n = 0n; for (const c of s) n = n * 58n + BigInt(A.indexOf(c)); return Buffer.from(n.toString(16).padStart(64, "0"), "hex"); };
 const gcm = (key, data) => { const d = createDecipheriv("aes-256-gcm", key, Buffer.alloc(12)); d.setAuthTag(data.subarray(-16)); return Buffer.concat([d.update(data.subarray(0, -16)), d.final()]); };
+/** Splits a batch file. It throws when a byte is missing or extra. */
+const split = (f) => {
+  assert.equal(f.subarray(0, 6).toString(), "CLSP1\n"); const n = f.readUInt32LE(6); assert.ok(n <= 4 * 1024 * 1024 && 10 + n <= f.length);
+  const m = JSON.parse(f.subarray(10, 10 + n).toString()); let at = 10 + n; const data = m.files.map((e) => f.subarray(at, at += e.size)); assert.equal(at, f.length); return { m, data };
+};
 
 test("sealed file", async () => {
   const { operator, sealed, opens } = await load("sealed"), jwk = (pub) => ({ kty: "OKP", crv: "X25519", x: pub.slice(6) });
@@ -19,13 +24,11 @@ test("sealed file", async () => {
   assert.deepEqual(JSON.parse(gcm(key, un(sealed.data)).toString()), opens);
 });
 test("batch file, keys, batch hash and references", async () => {
-  const v = await load("batch"), f = un(v.file), n = f.readUInt32LE(6), m = JSON.parse(f.subarray(10, 10 + n).toString()); let at = 10 + n;
-  assert.equal(f.subarray(0, 6).toString(), "CLSP1\n"); assert.deepEqual(m, v.manifest);
+  const v = await load("batch"), { m, data: parts } = split(un(v.file)); assert.deepEqual(m, v.manifest);
   m.files.forEach((e, i) => {
-    const data = f.subarray(at, at += e.size), key = un(v.keys.keys[i]), plain = gcm(key, data);
+    const data = parts[i], key = un(v.keys.keys[i]), plain = gcm(key, data);
     assert.equal(plain.toString(), v.plain[i]); assert.deepEqual([hex(plain), hex(data), hex(key)], [e.plain, e.cipher, e.key]);
   });
-  assert.equal(at, f.length);
   const root = hex(["claspero batch v1", m.cluster, m.copy, m.batch, ...m.files.map((e, i) => `${i} ${e.size} ${e.plain} ${e.cipher} ${e.key} ${JSON.stringify(e.name)}`)].join("\n"));
   assert.equal(root, v.root); assert.equal(v.keys.root, root); assert.equal(v.lockMemo, `claspero:1:${root}`); assert.equal(v.payMemo, `claspero:pay:1:${root}`);
   assert.equal(base58(sha(`claspero ref v1 ${m.cluster} ${m.copy} ${m.batch}`)), v.ref); assert.equal(base58(sha(`claspero pay ref v1 ${v.ref}`)), v.payRef);
@@ -45,3 +48,4 @@ test("receipt text and signatures", async () => {
     assert.ok(verify(null, Buffer.from(text), k, un(s.sig))); assert.ok(!verify(null, Buffer.from(`${text} `), k, un(s.sig)));
   }
 });
+test("damaged batch files are refused", async () => { for (const v of await load("batch-refuse")) assert.throws(() => split(un(v.file)), undefined, v.why); });

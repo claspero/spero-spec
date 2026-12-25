@@ -1,6 +1,6 @@
 # Claspero file formats, version 1
 
-This document tells you how to read and write Claspero files without the Claspero code. `vectors/` has one correct example of each format.
+This document tells you how to read and write Claspero files without the Claspero code. `vectors/` has correct examples of each format, and examples that a reader must refuse.
 
 ## Basics
 
@@ -60,7 +60,7 @@ The JSON inside a sealed file that a buyer sends to one operator.
   "files": [{ "name": "one.csv", "size": 19, "plain": "…", "cipher": "…", "key": "…" }] }
 ```
 
-`size` is the length of the encrypted file with its tag. `plain`, `cipher` and `key` are the `hex` hashes of the recording, the encrypted file, and the 32-byte AES key. `batch` starts at 1. Refuse a file with missing bytes or extra bytes.
+`size` is the length of the encrypted file with its tag. `plain`, `cipher` and `key` are the `hex` hashes of the recording, the encrypted file, and the 32-byte AES key. `batch` starts at 1. Refuse a file with missing bytes or extra bytes. `vectors/batch-refuse.json` has files to refuse.
 
 **File names and sizes are not encrypted.**
 
