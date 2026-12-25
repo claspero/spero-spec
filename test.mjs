@@ -16,13 +16,14 @@ const split = (f) => {
   const m = JSON.parse(f.subarray(10, 10 + n).toString()); let at = 10 + n; const data = m.files.map((e) => f.subarray(at, at += e.size)); assert.equal(at, f.length); return { m, data };
 };
 
-test("sealed file", async () => {
-  const { operator, sealed, opens } = await load("sealed"), jwk = (pub) => ({ kty: "OKP", crv: "X25519", x: pub.slice(6) });
-  assert.equal(sealed.to, operator.pub);
+const unseal = (operator, sealed) => {
+  const jwk = (pub) => ({ kty: "OKP", crv: "X25519", x: pub.slice(6) }); assert.equal(sealed.to, operator.pub);
   const secret = diffieHellman({ privateKey: createPrivateKey({ key: { ...jwk(operator.pub), d: operator.priv }, format: "jwk" }), publicKey: createPublicKey({ key: jwk(sealed.from), format: "jwk" }) });
   const key = Buffer.from(hkdfSync("sha256", secret, sealed.from + sealed.to, "claspero sealed v1", 32));
-  assert.deepEqual(JSON.parse(gcm(key, un(sealed.data)).toString()), opens);
-});
+  return JSON.parse(gcm(key, un(sealed.data)).toString());
+};
+test("sealed file", async () => { const { operator, sealed, opens } = await load("sealed"); assert.deepEqual(unseal(operator, sealed), opens); });
+test("changed sealed files are refused", async () => { const { operator, cases } = await load("sealed-refuse"); for (const v of cases) assert.throws(() => unseal(operator, v.sealed), undefined, v.why); });
 test("batch file, keys, batch hash and references", async () => {
   const v = await load("batch"), { m, data: parts } = split(un(v.file)); assert.deepEqual(m, v.manifest);
   m.files.forEach((e, i) => {

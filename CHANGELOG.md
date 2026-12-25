@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.4.0
+
+- `vectors/sealed-refuse.json`: four changed sealed files that a reader must refuse.
+
 ## v0.3.0
 
 - `vectors/receipt-rejected.json`: a rejected receipt with a failed file and different terms.

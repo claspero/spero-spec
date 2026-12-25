@@ -26,6 +26,8 @@ An X25519 key pair. The public key is `clasp1` and the `b64` of the 32 key bytes
 3. The AES key is HKDF-SHA256 of the shared secret, 32 bytes. The salt is the text `from` followed by the text `to`. The info is `claspero sealed v1`.
 4. `data` is `b64` of the encrypted JSON.
 
+Refuse a file when the tag is wrong, or when `to` is not your key. `vectors/sealed-refuse.json` has files to refuse.
+
 A sealed file does not prove who sent it.
 
 ## Brief
