@@ -1,6 +1,6 @@
 {
   "name": "spero-spec",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "description": "File formats and test data for Claspero.",
   "license": "Apache-2.0",
   "author": "Claspero",

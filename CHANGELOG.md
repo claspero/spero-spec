@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.9.0
+
+- `read.py` writes the receipt text.
+
 ## v0.8.0
 
 - `read.py`: a Python implementation of the batch hash, the references and the sample. It has no packages.

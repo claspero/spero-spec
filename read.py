@@ -45,6 +45,35 @@ def draw(blockhash, root, files, sample):
     return sorted(order[:sample])
 
 
+def receipt_text(r):
+    def yes(value):
+        return "yes" if value else "no"
+
+    def positions(items):
+        return ", ".join(str(i + 1) for i in items) or "none"
+
+    file_list = sha("\n".join(f"{f['hash']} {name_json(f['name'])}" for f in r["files"])).hex()
+    return "\n".join([
+        "Claspero receipt v1",
+        "This signature does not move money.",
+        "",
+        f"Network: Solana {r['cluster']}",
+        f"Order copy: {r['copy']}",
+        f"Batch: {r['batch']}",
+        f"Batch hash: {r['root']}",
+        f"Lock transaction: {r['lock']}",
+        f"Date: {r['date']}",
+        f"Decision: {r['decision']}",
+        f"Files: {len(r['files'])}",
+        f"File list hash: {file_list}",
+        f"Sample: {positions(r['sample'])}",
+        f"Failed: {positions(r['failed'])}",
+        f"Consent of people recorded: {yes(r['terms']['consent'])}",
+        f"Exclusive to the buyer: {yes(r['terms']['exclusive'])}",
+        f"Buyer can resell: {yes(r['terms']['resale'])}",
+    ])
+
+
 def same(name, a, b):
     if a != b:
         sys.exit(f"FAIL {name}")
@@ -58,3 +87,6 @@ if __name__ == "__main__":
     same("references", references(batch["manifest"]), (batch["ref"], batch["payRef"]))
     for d in load("draw") + load("draw-edges"):
         same(f"sample of {d['sample']} from {d['files']}", draw(d["blockhash"], d["root"], d["files"], d["sample"]), d["positions"])
+    for name in ("receipt", "receipt-rejected"):
+        v = load(name)
+        same(f"{name} text", receipt_text(v["receipt"]), v["text"])
