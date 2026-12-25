@@ -72,3 +72,13 @@ test("a key file must be for this batch", async () => {
   const { root, manifest, keys } = await load("batch"), accept = (k) => k.root === root && Object.entries(k.keys).every(([i, s]) => un(s).length === 32 && hex(un(s)) === manifest.files[i]?.key);
   assert.ok(accept(keys)); for (const v of await load("keys-refuse")) assert.ok(!accept(v.keys), v.why);
 });
+test("the USDC account of a wallet", async () => {
+  const { usdc, accounts } = await load("usdc-account"), TOKEN = "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA", PROGRAM = "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL";
+  // A program address is the first hash, from 255 down, that is not a point on the ed25519 curve.
+  const P = 2n ** 255n - 19n, mod = (n) => ((n % P) + P) % P, pow = (b, e) => { let r = 1n; for (b = mod(b); e; e >>= 1n) { if (e & 1n) r = r * b % P; b = b * b % P; } return r; }, D = mod(-121665n * pow(121666n, P - 2n));
+  const onCurve = (h) => { const y = BigInt(`0x${Buffer.from(h).reverse().toString("hex")}`) & (2n ** 255n - 1n), x2 = mod((y * y - 1n) * pow(D * y * y + 1n, P - 2n)); return x2 === 0n || pow(x2, (P - 1n) / 2n) === 1n; };
+  for (const { wallet, account } of accounts) {
+    let bump = 256, h; do h = sha(Buffer.concat([...[wallet, TOKEN, usdc].map(unbase58), Buffer.from([--bump]), unbase58(PROGRAM), Buffer.from("ProgramDerivedAddress")])); while (onCurve(h));
+    assert.equal(base58(h), account);
+  }
+});

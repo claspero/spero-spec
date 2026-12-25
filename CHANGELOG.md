@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.11.0
+
+- The token accounts of a payment, and `vectors/usdc-account.json` with six wallets.
+
 ## v0.10.0
 
 - `vectors/keys-refuse.json`: three key files that a reader must refuse.

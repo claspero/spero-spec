@@ -113,7 +113,7 @@ If the sample size is above the number of files, the sample is all files. `vecto
 
 ## Payment
 
-The buyer sends USDC to the operator wallet with a `TransferChecked` instruction. The extra account is `payRef`, the `base58` hash of `claspero pay ref v1 <ref>`. The memo is:
+The buyer sends USDC to the operator wallet with a `TransferChecked` instruction. Both token accounts are the associated token accounts of the wallets. `vectors/usdc-account.json` has examples for devnet USDC. The extra account is `payRef`, the `base58` hash of `claspero pay ref v1 <ref>`. The memo is:
 
 ```text
 claspero:pay:1:<root>

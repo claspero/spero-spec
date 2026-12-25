@@ -1,0 +1,29 @@
+{
+  "usdc": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+  "accounts": [
+    {
+      "wallet": "D166NDkLFUoTXkg8ruCb4DQLo6GRsS31S2Ym7ZGimN6b",
+      "account": "H5ML2iDepxfsUMmMtEd4FBogLkVbJj24dnzNMg6rmne1"
+    },
+    {
+      "wallet": "6T8hpTF3rjAvTLKywkcPwmapbfAHgwcMNXo215Ft3bMz",
+      "account": "BBELM5xyootnmfZ9M5qeiCSMDxf1D5JTjUAmpb2wfwce"
+    },
+    {
+      "wallet": "CsjZRPXpKkmv8UWgVUqm3k5nk54Y9hhE5G9YAeERrosR",
+      "account": "5EEP7y6WaxXjv9FneuNPbSEzoGXUYJ5N2hyjVj78ixfM"
+    },
+    {
+      "wallet": "E8SowpqS1wserqYMBBdPzVeCtkA3AVqgfasWUbTB3W9R",
+      "account": "FS4x1SuWpVHmUsRsq2jhdbB2XugXXankMNQtd7m2vWM6"
+    },
+    {
+      "wallet": "CErTsJtE2mstD8eKGr3CsbZt4HdyL9o1kw8Bygt6ZArf",
+      "account": "GkShNSBJTG5LsKLrQua2SdJ3S5Sa9gFzPy6xQ16Eanst"
+    },
+    {
+      "wallet": "4UctSZaLNtDgYQS2BPnT1KhZqyY5DS4djViJ26F4hkRG",
+      "account": "Hv9ZZjMEmasDNMNt3htdqjBNwSuSJGi1jerzAdtSVNEY"
+    }
+  ]
+}
