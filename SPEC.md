@@ -98,7 +98,7 @@ The operator sends one transaction with a transfer of 0 SOL to the same wallet, 
 claspero:1:<root>
 ```
 
-The first finalized transaction on `ref` with a correct memo and no error is the lock. Ignore each later lock. The first signer is the operator wallet.
+The first finalized transaction on `ref` with a correct memo and no error is the lock. Ignore each later lock. The memo must end with the 64 characters of `root` in lower case. `vectors/lock.json` has lists of transactions, newest first, and the lock in each one. The first signer is the operator wallet.
 
 ## Random sample
 

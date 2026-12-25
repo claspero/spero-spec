@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.7.0
+
+- The exact rule for the lock memo, and `vectors/lock.json` with seven lists of transactions.
+
 ## v0.6.0
 
 - The amount of a payment, and `vectors/payment.json` with ten transactions that count or do not count.

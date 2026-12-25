@@ -1,0 +1,128 @@
+[
+  {
+    "why": "One lock",
+    "transactions": [
+      {
+        "signature": "a",
+        "slot": 10,
+        "err": null,
+        "memo": "[76] claspero:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+      }
+    ],
+    "lock": "a",
+    "root": "774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+  },
+  {
+    "why": "Two locks: the first one counts",
+    "transactions": [
+      {
+        "signature": "b",
+        "slot": 20,
+        "err": null,
+        "memo": "[76] claspero:1:0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "a",
+        "slot": 10,
+        "err": null,
+        "memo": "[76] claspero:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+      }
+    ],
+    "lock": "a",
+    "root": "774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+  },
+  {
+    "why": "The first transaction failed",
+    "transactions": [
+      {
+        "signature": "b",
+        "slot": 20,
+        "err": null,
+        "memo": "[76] claspero:1:0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "signature": "a",
+        "slot": 10,
+        "err": {
+          "InstructionError": [
+            0,
+            "Custom"
+          ]
+        },
+        "memo": "[76] claspero:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+      }
+    ],
+    "lock": "b",
+    "root": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  {
+    "why": "The first transaction has no memo",
+    "transactions": [
+      {
+        "signature": "b",
+        "slot": 20,
+        "err": null,
+        "memo": "[76] claspero:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+      },
+      {
+        "signature": "a",
+        "slot": 10,
+        "err": null,
+        "memo": null
+      }
+    ],
+    "lock": "b",
+    "root": "774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+  },
+  {
+    "why": "The first memo has extra text",
+    "transactions": [
+      {
+        "signature": "b",
+        "slot": 20,
+        "err": null,
+        "memo": "[76] claspero:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+      },
+      {
+        "signature": "a",
+        "slot": 10,
+        "err": null,
+        "memo": "[76] claspero:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb x"
+      }
+    ],
+    "lock": "b",
+    "root": "774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+  },
+  {
+    "why": "The first hash has capital letters",
+    "transactions": [
+      {
+        "signature": "b",
+        "slot": 20,
+        "err": null,
+        "memo": "[76] claspero:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+      },
+      {
+        "signature": "a",
+        "slot": 10,
+        "err": null,
+        "memo": "[76] claspero:1:774559CE017A10E75161E74A83174D2E2DCC887AE74573E80FAC5105B007A4CB"
+      }
+    ],
+    "lock": "b",
+    "root": "774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+  },
+  {
+    "why": "There is no lock",
+    "transactions": [
+      {
+        "signature": "a",
+        "slot": 10,
+        "err": null,
+        "memo": "[80] claspero:pay:1:774559ce017a10e75161e74a83174d2e2dcc887ae74573e80fac5105b007a4cb"
+      }
+    ],
+    "lock": null,
+    "root": null
+  }
+]

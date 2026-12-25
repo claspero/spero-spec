@@ -57,3 +57,9 @@ test("only a correct payment counts", async () => {
     assert.equal(String(!meta.err && memos.length === 1 && memos[0].parsed === `claspero:pay:1:${root}` && up > 0n ? up : 0n), amount, why);
   }
 });
+test("the first correct memo is the lock", async () => {
+  for (const { why, transactions, lock, root } of await load("lock")) {
+    const memo = (t) => t.err ? null : /(?:^|\s)claspero:1:([0-9a-f]{64})$/.exec(t.memo ?? ""), first = transactions.toReversed().find(memo);
+    assert.deepEqual([first?.signature ?? null, first ? memo(first)[1] : null], [lock, root], why);
+  }
+});
