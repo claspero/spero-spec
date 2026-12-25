@@ -1,6 +1,7 @@
 // A second implementation of SPEC.md, written with node:crypto only. It must agree with every test vector.
 import assert from "node:assert/strict";
 import { createDecipheriv, createHash, createPrivateKey, createPublicKey, diffieHellman, hkdfSync, verify } from "node:crypto";
+import { spawnSync } from "node:child_process";
 import { readFile } from "node:fs/promises";
 import { test } from "node:test";
 
@@ -62,4 +63,8 @@ test("the first correct memo is the lock", async () => {
     const memo = (t) => t.err ? null : /(?:^|\s)claspero:1:([0-9a-f]{64})$/.exec(t.memo ?? ""), first = transactions.toReversed().find(memo);
     assert.deepEqual([first?.signature ?? null, first ? memo(first)[1] : null], [lock, root], why);
   }
+});
+test("the Python reader agrees with the vectors", () => {
+  const dir = new URL(".", import.meta.url), r = spawnSync("python3", ["-I", "read.py", "vectors"], { cwd: dir, encoding: "utf8" });
+  assert.equal(r.status, 0, r.stdout + r.stderr); assert.ok(r.stdout.trim().split("\n").length > 10);
 });

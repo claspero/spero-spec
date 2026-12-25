@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.8.0
+
+- `read.py`: a Python implementation of the batch hash, the references and the sample. It has no packages.
+
 ## v0.7.0
 
 - The exact rule for the lock memo, and `vectors/lock.json` with seven lists of transactions.
